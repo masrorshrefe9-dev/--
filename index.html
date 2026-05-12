@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Sister</title>
+    <style>
+        /* ڕەنگێ باکگراوندێ گشتی ڕەشە */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: black;
+            overflow: hidden; /* دا کو سکرۆلێ دەرەکی دیار نەبیت */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial Black', sans-serif;
+        }
+
+        /* بەشێ نڤیسینا کو ژ سەری بۆ خوارێ دهێت */
+        .scrolling-container {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: moveDown 10s linear infinite;
+        }
+
+        .text-item {
+            font-size: 5rem; /* قەبارێ نڤیسینێ گەلەک مەزنە */
+            font-weight: bold;
+            color: red; /* ڕەنگێ نڤیسینێ سوورە */
+            margin: 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            /* هندەک سێبەر بۆ ئەوەی جوانتر ل سەر ڕەنگێ ڕەش دیار بیت */
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+        }
+
+        /* ئەنیمەیشنا لڤینێ */
+        @keyframes moveDown {
+            0% {
+                transform: translateY(-100%);
+            }
+            100% {
+                transform: translateY(100%);
+            }
+        }
+
+        /* ستایلەکێ زێدە بۆ وێ نڤیسینا ل نیڤەکێ جێگیرە (ئەگەر تە بڤێت) */
+        .center-title {
+            position: relative;
+            z-index: 10;
+            color: white;
+            font-size: 2rem;
+            background: rgba(0,0,0,0.7);
+            padding: 10px 20px;
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scrolling-container">
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+        <div class="text-item">Best Sister</div>
+    </div>
+
+</body>
+</html>
